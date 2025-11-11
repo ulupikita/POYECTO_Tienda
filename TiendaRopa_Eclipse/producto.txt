@@ -1,0 +1,2 @@
+00000001|sueter|M|sueter|89.0
+00000002|mango|L|short|39.0
